@@ -1,0 +1,51 @@
+{
+  "name": "client-debug-log-client",
+  "version": "1.0.0",
+  "author": "Mats Hanisch",
+  "description": "Lightweight TypeScript browser client for client-debug-log.",
+  "license": "MIT",
+  "homepage": "https://github.com/mats-hanisch/client-debug-log-client#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mats-hanisch/client-debug-log-client.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mats-hanisch/client-debug-log-client/issues"
+  },
+  "type": "module",
+  "main": "index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && tsup",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "client-debug-log-shared": "^1.1.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
+  },
+  "keywords": [
+    "client-debug-log",
+    "logging",
+    "debug-logging",
+    "logger",
+    "browser",
+    "frontend",
+    "typescript",
+    "remote-logging",
+    "browser-logger",
+    "log-client"
+  ]
+}
